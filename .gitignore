@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Generated outputs (large — don't commit)
+audio_extract.wav
+transcript.json
+transcript.txt
+viral_clips_data.json
+VIRAL_CLIPS_REPORT.md
+clips/
+pipeline.log
+
+# Source media
+media/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# uv
+uv.lock

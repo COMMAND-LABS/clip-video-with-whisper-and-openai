@@ -1,0 +1,14 @@
+[project]
+name = "viral-clips-generator"
+version = "0.1.0"
+description = "Turn a long-form video into 18 viral short-form clips using Whisper + GPT-4o + FFmpeg"
+requires-python = ">=3.11"
+dependencies = [
+    "faster-whisper>=1.2.1",
+    "openai>=1.82.0",
+    "python-dotenv>=1.1.0",
+]
+
+[tool.uv]
+# Run `uv sync` after cloning to create the virtual environment
+managed = true

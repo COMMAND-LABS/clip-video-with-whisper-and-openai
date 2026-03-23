@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ffmpeg -version)",
+      "Bash(python3 -c \"import whisper; print\\(''whisper ok''\\)\")",
+      "Bash(python3 -c \"import anthropic; print\\(''anthropic ok''\\)\")",
+      "Bash(python3 -c \"import anthropic; print\\(anthropic.__version__\\)\")",
+      "Bash(ffprobe -v quiet -print_format json -show_streams \"/Users/a/Documents/marketing-videos/3_2026/2_27_BUSINESS_IDEAS_AI_MASTERCLASS/media/BUSINESS IDEAS AI MASTERCLASS.mp4\")",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); [print\\(s[''codec_type''], s.get\\(''width'',''''\\), s.get\\(''height'',''''\\), s.get\\(''r_frame_rate'',''''\\), s.get\\(''duration'',''''\\)\\) for s in d[''streams'']]\")",
+      "Bash(python3 -c \"import anthropic; c = anthropic.Anthropic\\(\\); print\\(''API key OK''\\)\")",
+      "Bash(python3 -c \":*)",
+      "Bash(python3 generate_viral_clips.py)",
+      "Bash(pkill -f \"generate_viral_clips.py\")",
+      "Bash(python3 -c \"import faster_whisper; print\\(''faster_whisper ok'', faster_whisper.__version__\\)\")",
+      "Bash(python3 -c \"import torch; print\\(''MPS:'', torch.backends.mps.is_available\\(\\)\\); print\\(''MPS built:'', torch.backends.mps.is_built\\(\\)\\)\")",
+      "Bash(pip install faster-whisper)",
+      "Bash(python3 -c \"from faster_whisper import WhisperModel; print\\(''faster_whisper import OK''\\)\")",
+      "Bash(python3 -u generate_viral_clips.py)",
+      "Bash(python3 -c \"import openai; print\\(''openai'', openai.__version__\\)\")",
+      "Bash(python3 -c \"import dotenv; print\\(''dotenv ok''\\)\")",
+      "Bash(uv --version)",
+      "Bash(python3 -c \"import faster_whisper; print\\(faster_whisper.__version__\\)\")",
+      "Bash(python3 -c \"import openai; print\\(openai.__version__\\)\")",
+      "Bash(python3 -c \"import dotenv; print\\(dotenv.__version__\\)\")",
+      "Bash(pip show python-dotenv)",
+      "Bash(pip show faster-whisper)",
+      "Bash(pip show openai)",
+      "Bash(uv lock)",
+      "Bash(uv sync)",
+      "Bash(uv run python -c \"import faster_whisper, openai, dotenv; print\\(''All imports OK''\\)\")"
+    ]
+  }
+}
